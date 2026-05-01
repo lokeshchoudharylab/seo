@@ -1,0 +1,500 @@
+
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+.wrap { padding: 1.5rem 0; }
+.brand-bar { display: flex; align-items: center; gap: 12px; margin-bottom: 1.5rem; padding: 0.85rem 1.25rem; background: var(--color-background-secondary); border-radius: var(--border-radius-lg); border: 0.5px solid var(--color-border-tertiary); }
+.brand-dot { width: 10px; height: 10px; border-radius: 50%; background: #7F77DD; }
+.brand-title { font-size: 14px; font-weight: 500; color: var(--color-text-primary); }
+.brand-sub { font-size: 12px; color: var(--color-text-secondary); margin-left: auto; }
+
+.section { margin-bottom: 1.25rem; border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); overflow: hidden; }
+.section-header { display: flex; align-items: center; gap: 10px; padding: 0.85rem 1.25rem; border-bottom: 0.5px solid var(--color-border-tertiary); background: var(--color-background-secondary); cursor: pointer; user-select: none; }
+.section-header:hover { background: var(--color-background-tertiary); }
+.section-num { font-size: 11px; font-weight: 500; padding: 3px 9px; border-radius: 20px; }
+.section-title { font-size: 14px; font-weight: 500; color: var(--color-text-primary); flex: 1; }
+.count { font-size: 12px; color: var(--color-text-tertiary); }
+.chevron { font-size: 11px; color: var(--color-text-tertiary); transition: transform 0.2s; }
+.chevron.open { transform: rotate(90deg); }
+.section-body { padding: 1rem 1.25rem; display: none; }
+.section-body.open { display: block; }
+.kw-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 5px; }
+.kw { font-size: 13px; color: var(--color-text-primary); padding: 5px 10px; border-radius: var(--border-radius-md); border: 0.5px solid var(--color-border-tertiary); background: var(--color-background-primary); line-height: 1.4; }
+.kw.hot { border-color: #AFA9EC; }
+.sub-label { font-size: 11px; font-weight: 500; color: var(--color-text-secondary); margin: 0.9rem 0 0.45rem; text-transform: uppercase; letter-spacing: 0.05em; }
+.sub-label:first-child { margin-top: 0; }
+
+.product-chip { display: inline-flex; align-items: center; gap: 5px; font-size: 11px; padding: 3px 8px; border-radius: 20px; border: 0.5px solid var(--color-border-tertiary); color: var(--color-text-secondary); background: var(--color-background-secondary); margin: 2px; cursor: default; }
+.product-strip { display: flex; flex-wrap: wrap; margin-bottom: 1rem; }
+
+.s1 .section-num { background: #EEEDFE; color: #3C3489; }
+.s2 .section-num { background: #E1F5EE; color: #0F6E56; }
+.s3 .section-num { background: #FAEEDA; color: #633806; }
+.s4 .section-num { background: #FAECE7; color: #712B13; }
+.s5 .section-num { background: #FBEAF0; color: #72243E; }
+.s6 .section-num { background: #E6F1FB; color: #0C447C; }
+.s7 .section-num { background: #EAF3DE; color: #3B6D11; }
+.s8 .section-num { background: #FCEBEB; color: #791F1F; }
+.s9 .section-num { background: #F1EFE8; color: #444441; }
+.s10 .section-num { background: #EEEDFE; color: #26215C; }
+</style>
+
+<div class="wrap">
+
+<div class="brand-bar">
+  <div class="brand-dot"></div>
+  <span class="brand-title">Hookaba — LED Backpack Gifting Keyword Map</span>
+  <span class="brand-sub">India · 2026 · 270+ keywords</span>
+</div>
+
+<p style="font-size:12px;color:var(--color-text-secondary);margin-bottom:1rem;">Products mapped: Eye Rover Biker · GlowBuddy Kids · Dazz Roll Women · Urban Buzz · Eye Rover Junior · Fade Streak · Boom Blaze · Bat Grit · GlowBuddy Panda · Glowbuddy Boo · Expressa · Eye Rover Adventure</p>
+
+<div class="section s1">
+  <div class="section-header" onclick="toggle(this)">
+    <span class="section-num">01</span>
+    <span class="section-title">Primary Keywords — LED Backpack Gifting</span>
+    <span class="count">24 kw</span>
+    <span class="chevron open">▶</span>
+  </div>
+  <div class="section-body open">
+    <div class="kw-grid">
+      <div class="kw hot">LED backpack gift India</div>
+      <div class="kw hot">premium LED backpack for gifting</div>
+      <div class="kw hot">glowing backpack gift India</div>
+      <div class="kw hot">best LED backpack gift 2026</div>
+      <div class="kw hot">smart LED backpack gift India</div>
+      <div class="kw">light up backpack gift India</div>
+      <div class="kw">neon backpack gift India</div>
+      <div class="kw">Hookaba LED backpack gift</div>
+      <div class="kw">buy LED backpack gift India</div>
+      <div class="kw">gifting LED backpack online India</div>
+      <div class="kw">luxury LED backpack India</div>
+      <div class="kw">premium light-up backpack India</div>
+      <div class="kw">designer LED backpack gift</div>
+      <div class="kw">trending LED backpack gift 2026</div>
+      <div class="kw">unique backpack gift with LED India</div>
+      <div class="kw">glowing school bag gift India</div>
+      <div class="kw">LED display backpack India</div>
+      <div class="kw">cool backpack gift India</div>
+      <div class="kw">best LED bag for gifting India</div>
+      <div class="kw">tech backpack gift India</div>
+      <div class="kw">futuristic backpack gift India</div>
+      <div class="kw">top-rated LED backpack gift India</div>
+      <div class="kw">LED backpack gift with USB charging</div>
+      <div class="kw">premium smart bag gift India</div>
+    </div>
+  </div>
+</div>
+
+<div class="section s2">
+  <div class="section-header" onclick="toggle(this)">
+    <span class="section-num">02</span>
+    <span class="section-title">Secondary Keywords</span>
+    <span class="count">20 kw</span>
+    <span class="chevron">▶</span>
+  </div>
+  <div class="section-body">
+    <div class="kw-grid">
+      <div class="kw">LED backpack brand India</div>
+      <div class="kw">best LED backpack brand India 2026</div>
+      <div class="kw">Hookaba backpack India</div>
+      <div class="kw">Hookaba LED bag price</div>
+      <div class="kw">LED backpack for daily use India</div>
+      <div class="kw">stylish light-up bag India</div>
+      <div class="kw">waterproof LED backpack India</div>
+      <div class="kw">anti-theft LED backpack gift</div>
+      <div class="kw">USB charging backpack India gift</div>
+      <div class="kw">LED backpack with laptop compartment</div>
+      <div class="kw">eye-catching backpack gift India</div>
+      <div class="kw">unique tech gift India 2026</div>
+      <div class="kw">premium backpack with lights India</div>
+      <div class="kw">glowing bag for travel India</div>
+      <div class="kw">smart backpack gifting India</div>
+      <div class="kw">backpack with LED screen India</div>
+      <div class="kw">colourful LED bag gift India</div>
+      <div class="kw">LED backpack for adventure</div>
+      <div class="kw">night visibility backpack gift</div>
+      <div class="kw">rechargeable LED backpack India</div>
+    </div>
+  </div>
+</div>
+
+<div class="section s3">
+  <div class="section-header" onclick="toggle(this)">
+    <span class="section-num">03</span>
+    <span class="section-title">Long-Tail Keywords</span>
+    <span class="count">26 kw</span>
+    <span class="chevron">▶</span>
+  </div>
+  <div class="section-body">
+    <div class="kw-grid">
+      <div class="kw">best LED backpack to gift someone in India 2026</div>
+      <div class="kw">premium LED backpack gift for college students</div>
+      <div class="kw">LED backpack gift under 10000 India</div>
+      <div class="kw">LED backpack gift under 5000 India</div>
+      <div class="kw">which LED backpack to gift in India</div>
+      <div class="kw">glowing backpack birthday gift for teenager India</div>
+      <div class="kw">LED biker backpack gift for men India</div>
+      <div class="kw">LED backpack gift for bike riders India</div>
+      <div class="kw">women's LED backpack gift idea India</div>
+      <div class="kw">stylish LED backpack for girlfriend gift</div>
+      <div class="kw">kids LED backpack gift for birthday India</div>
+      <div class="kw">glowing school bag birthday gift India</div>
+      <div class="kw">best LED backpack gift for husband India</div>
+      <div class="kw">Eye Rover LED backpack India gift</div>
+      <div class="kw">Dazz Roll LED backpack gift for women</div>
+      <div class="kw">GlowBuddy kids LED bag gift India</div>
+      <div class="kw">Urban Buzz LED backpack for daily gifting</div>
+      <div class="kw">LED backpack Diwali gift India 2026</div>
+      <div class="kw">premium LED bag for Rakhi gift India</div>
+      <div class="kw">corporate gift LED backpack India</div>
+      <div class="kw">LED backpack bulk order gift India</div>
+      <div class="kw">personalised LED backpack gift India</div>
+      <div class="kw">LED backpack gift for adventure lover India</div>
+      <div class="kw">cool unique gift for traveller LED backpack</div>
+      <div class="kw">gift a light up backpack to friend India</div>
+      <div class="kw">best tech gift for men India LED bag</div>
+    </div>
+  </div>
+</div>
+
+<div class="section s4">
+  <div class="section-header" onclick="toggle(this)">
+    <span class="section-num">04</span>
+    <span class="section-title">Occasion-Based Keywords</span>
+    <span class="count">46 kw</span>
+    <span class="chevron">▶</span>
+  </div>
+  <div class="section-body">
+    <p class="sub-label">Birthday</p>
+    <div class="kw-grid">
+      <div class="kw">LED backpack birthday gift India</div>
+      <div class="kw">glowing bag birthday gift for kids India</div>
+      <div class="kw">best birthday gift LED backpack 2026</div>
+      <div class="kw">LED backpack birthday gift for teen India</div>
+      <div class="kw">light-up backpack birthday gift for him</div>
+    </div>
+    <p class="sub-label">Corporate &amp; Bulk</p>
+    <div class="kw-grid">
+      <div class="kw">corporate gift LED backpack India</div>
+      <div class="kw">bulk LED backpack gifting India</div>
+      <div class="kw">branded LED bag corporate gift</div>
+      <div class="kw">corporate return gift LED bag India</div>
+      <div class="kw">Hookaba corporate gifting India</div>
+      <div class="kw">LED backpack bulk order India 2026</div>
+    </div>
+    <p class="sub-label">Festive — Diwali, Rakhi, Eid</p>
+    <div class="kw-grid">
+      <div class="kw">Diwali gift LED backpack India</div>
+      <div class="kw">Rakhi gift LED backpack for brother</div>
+      <div class="kw">Rakhi gift LED bag for sister India</div>
+      <div class="kw">New Year gift LED backpack 2026</div>
+      <div class="kw">Eid gift LED bag India</div>
+      <div class="kw">Christmas gift glowing backpack India</div>
+      <div class="kw">festive season LED backpack gift</div>
+    </div>
+    <p class="sub-label">Graduation &amp; Milestones</p>
+    <div class="kw-grid">
+      <div class="kw">graduation gift LED backpack India</div>
+      <div class="kw">farewell gift LED bag India</div>
+      <div class="kw">gift for new job LED backpack India</div>
+      <div class="kw">college admission LED bag gift India</div>
+    </div>
+    <p class="sub-label">Return Gifts &amp; Events</p>
+    <div class="kw-grid">
+      <div class="kw">return gift LED backpack India</div>
+      <div class="kw">event return gift LED bag bulk</div>
+      <div class="kw">concert event gift LED backpack</div>
+      <div class="kw">rave party gift LED bag India</div>
+    </div>
+    <p class="sub-label">Travel &amp; Adventure</p>
+    <div class="kw-grid">
+      <div class="kw">travel gift LED backpack India</div>
+      <div class="kw">adventure gift LED backpack India</div>
+      <div class="kw">trekking gift LED bag India</div>
+      <div class="kw">night ride gift LED backpack biker</div>
+      <div class="kw">camping gift LED backpack India</div>
+    </div>
+    <p class="sub-label">Anniversary</p>
+    <div class="kw-grid">
+      <div class="kw">anniversary gift LED backpack India</div>
+      <div class="kw">unique anniversary gift bag India</div>
+      <div class="kw">surprise gift LED backpack for partner</div>
+    </div>
+  </div>
+</div>
+
+<div class="section s5">
+  <div class="section-header" onclick="toggle(this)">
+    <span class="section-num">05</span>
+    <span class="section-title">Audience-Based Keywords</span>
+    <span class="count">44 kw</span>
+    <span class="chevron">▶</span>
+  </div>
+  <div class="section-body">
+    <p class="sub-label">For kids</p>
+    <div class="kw-grid">
+      <div class="kw">LED backpack gift for kids India</div>
+      <div class="kw">glowing school bag for kids India</div>
+      <div class="kw">kids LED bag birthday gift India</div>
+      <div class="kw">GlowBuddy kids backpack India gift</div>
+      <div class="kw">light up school bag for child India</div>
+      <div class="kw">best gift for kids LED school bag</div>
+    </div>
+    <p class="sub-label">For women</p>
+    <div class="kw-grid">
+      <div class="kw">LED backpack gift for women India</div>
+      <div class="kw">glowing backpack gift for girlfriend</div>
+      <div class="kw">stylish LED bag gift for wife India</div>
+      <div class="kw">Dazz Roll LED backpack for women gift</div>
+      <div class="kw">premium women's LED bag India</div>
+      <div class="kw">trendy light-up bag for women 2026</div>
+    </div>
+    <p class="sub-label">For men</p>
+    <div class="kw-grid">
+      <div class="kw">LED backpack gift for men India</div>
+      <div class="kw">glowing bag for boyfriend gift India</div>
+      <div class="kw">premium LED backpack for husband gift</div>
+      <div class="kw">best LED bag gift for dad India</div>
+      <div class="kw">Urban Buzz LED backpack gift for men</div>
+    </div>
+    <p class="sub-label">For bikers</p>
+    <div class="kw-grid">
+      <div class="kw">LED backpack for biker gift India</div>
+      <div class="kw">Eye Rover biker LED bag gift</div>
+      <div class="kw">night riding backpack gift India</div>
+      <div class="kw">biker safety LED bag gift</div>
+      <div class="kw">gift for bike lover LED backpack India</div>
+    </div>
+    <p class="sub-label">For students</p>
+    <div class="kw-grid">
+      <div class="kw">LED backpack gift for college student India</div>
+      <div class="kw">glowing bag gift for teenager India</div>
+      <div class="kw">school LED bag gift for child India</div>
+      <div class="kw">campus LED backpack gift India</div>
+      <div class="kw">best bag gift for college going India 2026</div>
+    </div>
+    <p class="sub-label">For travellers</p>
+    <div class="kw-grid">
+      <div class="kw">LED backpack gift for traveller India</div>
+      <div class="kw">Eye Rover Adventure backpack gift</div>
+      <div class="kw">glowing travel bag gift India</div>
+      <div class="kw">adventure LED bag for trekker gift</div>
+    </div>
+    <p class="sub-label">For professionals</p>
+    <div class="kw-grid">
+      <div class="kw">LED laptop backpack gift for professional</div>
+      <div class="kw">Expressa LED backpack gift for office</div>
+      <div class="kw">premium smart work bag gift India</div>
+    </div>
+  </div>
+</div>
+
+<div class="section s6">
+  <div class="section-header" onclick="toggle(this)">
+    <span class="section-num">06</span>
+    <span class="section-title">Commercial Intent Keywords</span>
+    <span class="count">26 kw</span>
+    <span class="chevron">▶</span>
+  </div>
+  <div class="section-body">
+    <div class="kw-grid">
+      <div class="kw">buy LED backpack gift India</div>
+      <div class="kw">buy Hookaba LED backpack online</div>
+      <div class="kw">best LED backpack under 10000 India</div>
+      <div class="kw">best LED backpack under 7000 India</div>
+      <div class="kw">affordable LED backpack gift India</div>
+      <div class="kw">top-rated LED backpack India 2026</div>
+      <div class="kw">trending LED backpack gift 2026</div>
+      <div class="kw">LED backpack price India</div>
+      <div class="kw">Hookaba backpack price</div>
+      <div class="kw">best selling LED backpack India</div>
+      <div class="kw">LED backpack sale India</div>
+      <div class="kw">LED backpack discount India</div>
+      <div class="kw">order LED backpack gift online India</div>
+      <div class="kw">LED backpack gift delivery India</div>
+      <div class="kw">same day delivery LED backpack Delhi</div>
+      <div class="kw">LED backpack free shipping India</div>
+      <div class="kw">LED backpack COD India</div>
+      <div class="kw">gift wrap LED backpack India</div>
+      <div class="kw">premium LED bag bulk order India</div>
+      <div class="kw">Hookaba bulk gift order India</div>
+      <div class="kw">value for money LED backpack India</div>
+      <div class="kw">compare LED backpack brands India</div>
+      <div class="kw">shop LED backpack gift India</div>
+      <div class="kw">premium LED backpack deals India 2026</div>
+      <div class="kw">best offer LED backpack India</div>
+      <div class="kw">LED backpack with warranty India gift</div>
+    </div>
+  </div>
+</div>
+
+<div class="section s7">
+  <div class="section-header" onclick="toggle(this)">
+    <span class="section-num">07</span>
+    <span class="section-title">Product-Specific Keywords (Hookaba SKUs)</span>
+    <span class="count">24 kw</span>
+    <span class="chevron">▶</span>
+  </div>
+  <div class="section-body">
+    <p class="sub-label">Eye Rover Biker</p>
+    <div class="kw-grid">
+      <div class="kw">Eye Rover biker LED backpack gift India</div>
+      <div class="kw">best biker LED backpack India 2026</div>
+      <div class="kw">premium LED biker bag gift India</div>
+    </div>
+    <p class="sub-label">GlowBuddy &amp; Panda</p>
+    <div class="kw-grid">
+      <div class="kw">GlowBuddy kids LED backpack gift</div>
+      <div class="kw">GlowBuddy Panda backpack gift India</div>
+      <div class="kw">LED bag gift for child India GlowBuddy</div>
+    </div>
+    <p class="sub-label">Dazz Roll Women</p>
+    <div class="kw-grid">
+      <div class="kw">Dazz Roll women LED backpack gift</div>
+      <div class="kw">women LED backpack rollup gift India</div>
+    </div>
+    <p class="sub-label">Urban Buzz</p>
+    <div class="kw-grid">
+      <div class="kw">Urban Buzz LED backpack gift India</div>
+      <div class="kw">yellow LED backpack gift India</div>
+    </div>
+    <p class="sub-label">Eye Rover Adventure</p>
+    <div class="kw-grid">
+      <div class="kw">Eye Rover Adventure LED bag gift</div>
+      <div class="kw">adventure LED backpack trekking gift India</div>
+      <div class="kw">best LED hiking bag gift India</div>
+    </div>
+    <p class="sub-label">Expressa</p>
+    <div class="kw-grid">
+      <div class="kw">Expressa LED backpack gift for office</div>
+      <div class="kw">LED commuter backpack gift India</div>
+    </div>
+    <p class="sub-label">Boom Blaze &amp; Bat Grit</p>
+    <div class="kw-grid">
+      <div class="kw">Boom Blaze LED backpack India gift</div>
+      <div class="kw">Bat Grit LED backpack gift India</div>
+      <div class="kw">bold LED backpack gift for men India</div>
+    </div>
+    <p class="sub-label">Fade Streak</p>
+    <div class="kw-grid">
+      <div class="kw">Fade Streak LED backpack gift India</div>
+      <div class="kw">gradient LED backpack gift idea India</div>
+    </div>
+  </div>
+</div>
+
+<div class="section s8">
+  <div class="section-header" onclick="toggle(this)">
+    <span class="section-num">08</span>
+    <span class="section-title">Semantic / LSI Keywords</span>
+    <span class="count">22 kw</span>
+    <span class="chevron">▶</span>
+  </div>
+  <div class="section-body">
+    <div class="kw-grid">
+      <div class="kw">smart gift ideas India 2026</div>
+      <div class="kw">tech gifts for teenagers India</div>
+      <div class="kw">unique gift ideas India LED</div>
+      <div class="kw">gift for gadget lover India</div>
+      <div class="kw">night safety backpack India</div>
+      <div class="kw">visibility gear gift India</div>
+      <div class="kw">glow gear gifting India</div>
+      <div class="kw">light up accessories gift India</div>
+      <div class="kw">USB-C rechargeable bag India</div>
+      <div class="kw">neon accessories gift 2026</div>
+      <div class="kw">rave gear gift India</div>
+      <div class="kw">music festival bag gift India</div>
+      <div class="kw">Instagram-worthy backpack India</div>
+      <div class="kw">viral backpack gift India</div>
+      <div class="kw">Y2K accessories bag gift India</div>
+      <div class="kw">cyberpunk bag gift India</div>
+      <div class="kw">futuristic accessories India gift</div>
+      <div class="kw">creative gift for friend India</div>
+      <div class="kw">cool accessories gift for teens India</div>
+      <div class="kw">gifting experience premium India</div>
+      <div class="kw">premium unboxing gift India</div>
+      <div class="kw">best online gifting store India LED</div>
+    </div>
+  </div>
+</div>
+
+<div class="section s9">
+  <div class="section-header" onclick="toggle(this)">
+    <span class="section-num">09</span>
+    <span class="section-title">Blog Topic Keywords</span>
+    <span class="count">18 kw</span>
+    <span class="chevron">▶</span>
+  </div>
+  <div class="section-body">
+    <div class="kw-grid">
+      <div class="kw">best LED backpack gifts India 2026</div>
+      <div class="kw">why LED backpack makes a great gift India</div>
+      <div class="kw">top 10 LED backpacks to gift India</div>
+      <div class="kw">LED backpack gifting guide India 2026</div>
+      <div class="kw">best Diwali tech gifts LED backpack India</div>
+      <div class="kw">Hookaba vs other LED bags India</div>
+      <div class="kw">best LED backpack for kids India 2026</div>
+      <div class="kw">LED backpack for bikers safety India</div>
+      <div class="kw">trendy backpack gifts for teens India 2026</div>
+      <div class="kw">is a LED backpack a good gift India</div>
+      <div class="kw">best corporate gift LED backpack India</div>
+      <div class="kw">LED backpack gifting ideas every budget India</div>
+      <div class="kw">Eye Rover biker backpack review India</div>
+      <div class="kw">GlowBuddy kids bag review India</div>
+      <div class="kw">most gifted LED bags India 2026</div>
+      <div class="kw">unique Rakhi gift ideas LED bag India</div>
+      <div class="kw">tech accessories gifting trend India 2026</div>
+      <div class="kw">gift ideas for college students India LED</div>
+    </div>
+  </div>
+</div>
+
+<div class="section s10">
+  <div class="section-header" onclick="toggle(this)">
+    <span class="section-num">10</span>
+    <span class="section-title">Collection &amp; Product Page Keywords</span>
+    <span class="count">22 kw</span>
+    <span class="chevron">▶</span>
+  </div>
+  <div class="section-body">
+    <p class="sub-label">Collection pages</p>
+    <div class="kw-grid">
+      <div class="kw">LED backpacks for gifting India</div>
+      <div class="kw">shop LED backpack gifts India</div>
+      <div class="kw">buy premium LED backpack India</div>
+      <div class="kw">LED backpack for kids collection India</div>
+      <div class="kw">women LED backpack collection India</div>
+      <div class="kw">biker LED backpack collection India</div>
+      <div class="kw">LED travel backpack collection India</div>
+      <div class="kw">campus LED backpack collection India</div>
+      <div class="kw">Hookaba all LED backpacks India</div>
+      <div class="kw">festive LED backpack gift collection 2026</div>
+      <div class="kw">corporate LED gifting collection India</div>
+    </div>
+    <p class="sub-label">Product pages</p>
+    <div class="kw-grid">
+      <div class="kw">Eye Rover biker LED backpack buy India</div>
+      <div class="kw">GlowBuddy kids LED bag price India</div>
+      <div class="kw">Dazz Roll women LED backpack buy India</div>
+      <div class="kw">Urban Buzz LED backpack black yellow India</div>
+      <div class="kw">Expressa LED backpack office gift</div>
+      <div class="kw">Eye Rover Adventure buy India</div>
+      <div class="kw">Boom Blaze LED bag price India</div>
+      <div class="kw">Bat Grit LED backpack buy India</div>
+      <div class="kw">Fade Streak LED backpack gift buy</div>
+      <div class="kw">GlowBuddy Panda blue LED bag India</div>
+      <div class="kw">Glowbuddy Boo LED kids bag price</div>
+    </div>
+  </div>
+</div>
+
+</div>
+<script>
+function toggle(header) {
+  const body = header.nextElementSibling;
+  const chevron = header.querySelector('.chevron');
+  const isOpen = body.classList.contains('open');
+  body.classList.toggle('open', !isOpen);
+  chevron.classList.toggle('open', !isOpen);
+}
+</script>
